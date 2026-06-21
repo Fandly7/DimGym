@@ -1,0 +1,278 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+body{
+    background-color: rgb(44, 44, 44);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding:20px 40px;
+    display:flex;
+    align-items:center;
+    background-color: rgb(88, 0, 0);
+    border-radius: 0 0 40px 40px;
+}
+.right{
+    display: flex;
+}
+.logo{
+    font-size: 40px;
+}
+.register{
+    background-color: rgb(74, 74, 74);
+    color: white;
+    width: 160px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: 0.6s;
+}
+.register:hover{
+    background-color: rgb(42, 42, 42);
+}
+.enter{
+    background-color: rgb(74, 74, 74);
+    color: white;
+    width: 160px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    margin-left: 15px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: 0.6s;
+}
+.enter:hover{
+    background-color: rgb(42, 42, 42);
+}
+.hero{
+    background-color: rgb(74, 74, 74);
+    box-shadow: 0 10px 30px rgba(85, 41, 41, 0.6);            
+    margin: 30px 30px;
+    height: 400px;
+    width: 1470px;
+    border-radius: 20px;
+    padding: 30px;
+}
+.hero1{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+.hero2{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+}
+.hero3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 30px;
+}
+.hero a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(88, 0, 0);
+    width: 350px;
+    height: 100px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 15px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: 0.6s;
+}
+.hero a:hover{
+    background-color: rgb(50, 0, 0);
+}
+.better{
+    text-align: center;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+}
+.infa{
+    padding: 10px;
+}
+.card{
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    width: 400px;
+    background-color: rgb(74, 74, 74);
+    border-radius: 20px;
+    overflow: hidden;
+    display: inline-block;
+    margin: 30px;
+    transition: 0.6s;
+}
+.card:hover{
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transform: scale(1.05);
+}
+.card img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.card button{
+    margin-left: 5px;
+    background-color: rgb(88, 0, 0);
+    color: white;
+    width: 220px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: 0.6s;
+}
+.card button:hover{
+    background-color: rgb(50, 0, 0);
+}
+.description{
+    color: rgb(156, 156, 156);
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.price{
+    color: rgb(88, 0, 0);
+    font-size: 22px;
+    font-weight: bold;
+}
+.price span{
+    font-size: 14px;
+    font-weight: normal;
+}
+.about_us{
+    margin-inline: 100px;
+    line-height: 1.7;
+    letter-spacing: 2px;
+}
+.map{
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+}
+aside{
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    width: 300px;
+    background-color: rgb(74, 74, 74);
+    border-radius: 20px;
+    padding: 30px;
+    margin-inline: 30px;
+    transition: 0.6s;
+}
+.reclama {
+    display: flex;
+    gap: 30px;
+    max-width: 1450px;
+    margin: 60px auto 40px;
+    padding: 0 20px;
+}
+.reclamka {
+    flex: 1;
+    min-width: 250px;
+    background-color: rgb(74, 74, 74);
+    padding: 30px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.reclamka:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+.reclamka h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.reclamka p {
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+.reclamka a {
+    color: rgb(88, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.reclamka a:hover {
+    color: rgb(50, 0, 0);
+}
+footer{
+    background-color: rgb(25, 0, 0);
+    color: white;
+    border-radius: 50px 50px 0 0;
+}
+.footercontent{
+    padding: 50px;
+}
+.footertext{
+    width: 24%;
+    display: inline-block;
+    vertical-align: top;
+}
+.footertext h3{
+    margin-bottom: 15px;
+}
+.footertext p{
+    color: rgb(190,190,190);
+    line-height: 25px;
+}
+.footertext ul{
+    list-style: none;
+}
+.footertext li{
+    margin-bottom: 10px;
+}
+.footertext a{
+    text-decoration: none;
+    color: rgb(190,190,190);
+}
+.footertext a:hover{
+    color: rgb(88, 0, 0);
+}
+.footerbottom{
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid rgb(70,70,70);
+    color: rgb(170,170,170);
+}
+.socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+.iconki {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: rgb(70, 70, 70);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.iconki:hover {
+    background-color: rgb(88, 0, 0);
+}
