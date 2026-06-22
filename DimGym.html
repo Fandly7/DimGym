@@ -1,49 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DimGym — фитнес клуб</title>
     <link rel="stylesheet" href="DimGym.css">
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-    // 1. Кнопки "Купить абонемент"
-    const buy = document.querySelectorAll('.card .price button');
-    buy.forEach(btn => {
-        btn.addEventListener('click', function(e) {
-            e.stopPropagation(); // чтобы не срабатывал клик по карточке
-            const card = this.closest('.card');
-            const title = card.querySelector('h3')?.innerText || 'тренировка';
-            const price = card.querySelector('.price')?.innerText || 'цена';
-            alert(`Вы выбрали абонемент "${title}" за ${price.replace('Купить абонимент', '').trim()}. Спасибо за покупку!`);
-        });
-    });
-      // 2. Кнопка "Начать тренироваться!"
-    const hero = document.querySelector('.hero a');
-    if (hero) {
-        hero.addEventListener('click', function(e) {
-            e.preventDefault();
-           
-            const cards = document.querySelector('.cards');
-            if (cards) {
-                cards.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        });
-    }
-    // 3. Ссылки "Подробнее" в рекламных блоках
-    const reclamaLinks = document.querySelectorAll('.reclamka a');
-    reclamaLinks.forEach(link => {
-        link.addEventListener('click', function(e) {
-            e.preventDefault();
-            const parent = this.closest('.reclamka');
-            const title = parent.querySelector('h3')?.innerText || 'подробнее';
-            alert(`Подробнее о "${title}": скоро мы добавим полную информацию на эту страницу. Оставайся с нами!`);
-        });
-    });
-    console.log('DimGym — интерактивность включена!');
-});
-    </script>
-</head>
+    <script src="DimGym.js"></script></head>
 <body>
      <header>
         <h1 class="logo">Dim<span>Gym</span></h1>
@@ -55,7 +17,7 @@
      <main>
         <section class="hero">
             <div class="hero1"><h1>Стань сильнее с нами!</h1></div>
-            <div class="hero2"><h5>Профессниональный — клуб с своременным оборудованием</h5></div>
+            <div class="hero2"><h5>Профессиональный — клуб с современным оборудованием</h5></div>
             <div class="hero3"><a>Начать тренироваться!</a></div>
         </section>
         <section class="better">
@@ -72,7 +34,7 @@
                         </p>
                     <div class="price">
                         1 399 ₽ <span>/ месяц</span>
-                        <button>Купить абонимент</button>
+                        <button>Купить абонемент</button>
                     </div>
                 </div>
             </div>
@@ -85,7 +47,7 @@
                         </p>
                     <div class="price">
                         1 299 ₽ <span>/ месяц</span>
-                        <button>Купить абонимент</button>
+                        <button>Купить абонемент</button>
                     </div>
                 </div>
             </div>
@@ -94,11 +56,11 @@
                 <div class="infa">
                     <h3>Групповые занятия</h3>
                         <p class="description">
-                            Тренируйся в команде и достигая целей
+                            Тренируйся в команде и достигай целей
                         </p>
                     <div class="price">
                         1 199 ₽ <span>/ месяц</span>
-                        <button>Купить абонимент</button>
+                        <button>Купить абонемент</button>
                     </div>
                 </div>
             </div>
@@ -113,7 +75,7 @@
                         </p>
                     <div class="price">
                         1 499 ₽ <span>/ месяц</span>
-                        <button>Купить абонимент</button>
+                        <button>Купить абонемент</button>
                     </div>
                 </div>
             </div>
@@ -126,7 +88,7 @@
                         </p>
                     <div class="price">
                         1 099 ₽ <span>/ месяц</span>
-                        <button>Купить абонимент</button>
+                        <button>Купить абонемент</button>
                     </div>
                 </div>
             </div>
@@ -139,7 +101,7 @@
                         </p>
                     <div class="price">
                         6 499 ₽ <span>/ месяц</span>
-                        <button>Купить абонимент</button>
+                        <button>Купить абонемент</button>
                     </div>
                 </div>
             </div>
@@ -194,7 +156,7 @@
         <div class="footercontent">
             <div class="footertext">
                 <h3>Dim Gym</h3>
-                <p>Профессниональный фитнес клуб</p>
+                <p>Профессиональный фитнес клуб</p>
                  <div class="socials">
                     <a href="#" class="iconki" title="ВКонтакте">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
